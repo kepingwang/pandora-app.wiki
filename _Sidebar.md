@@ -1,5 +1,6 @@
-1. Overall Design
-2. User Rights
-3. Player Section
-4. Master Section
-5. Editor Section
+1. Game Requirements (TODO)
+2. Overall Design  
+ * User Rights
+ * Player Section
+ * Master Section
+ * Editor Section
