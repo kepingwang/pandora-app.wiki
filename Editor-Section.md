@@ -1,0 +1,1 @@
+The editor can create a new game by editing a copy of an existing game. The editable content includes personalities, actions, names (all names can be changed easily), statistics, action effects (to some extent). But the game flow is not easily editable.
