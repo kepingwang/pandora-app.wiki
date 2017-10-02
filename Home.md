@@ -1,5 +1,7 @@
 Welcome to the pandora-app wiki!
 
+### This page is not updated.
+
 There are two previous versions of this application:
 1. [Vanilla frontend JS version](https://github.com/kepingwang/pandora), which contains the action choices board and editor, and the personalities tableau.
 2. [Vue JS version](https://github.com/kepingwang/pandora-vue), where I was trying to add login and session persistence to the game (but hasn't finished).
